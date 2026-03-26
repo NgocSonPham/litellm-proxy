@@ -1,0 +1,38 @@
+# AI Gateway - Files to ignore in version control
+# =====================================================
+
+# --- Secrets & Credentials ---
+.env
+oauth_creds/*.json
+
+# --- Database & Analytics ---
+proxy.db
+proxy.db-shm
+proxy.db-wal
+key_usage.json
+
+# --- Caches ---
+.litellm_cache/
+cache/
+
+# --- Logs ---
+logs/
+
+# --- Python Artifacts ---
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# --- Virtual Environment ---
+.venv/
+
+# --- macOS ---
+.DS_Store
+
+# --- Editor ---
+.idea/
+.vscode/
+*.swp

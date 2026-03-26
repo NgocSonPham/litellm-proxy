@@ -1,0 +1,9 @@
+{
+  "name": "antigravity",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "bash start_proxy.sh",
+    "add-credential": "bash add-credential.sh"
+  }
+}
